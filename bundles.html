@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.ico" sizes="48x48" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <title>build your own bundle — mehfil</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="promo-bar">
+      karachi &amp; lahore next-day chilled delivery Rs. 250 · free shipping
+      over Rs. 3,000 · islamabad 48h
+    </div>
+    <header id="navbar">
+      <a class="logo" href="index.html">mehfil</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="index.html#flavors">flavors</a
+        ><a class="active" href="bundles.html">bundles</a
+        ><a href="about.html">about us</a><a href="contact.html">contact</a>
+      </nav>
+      <button id="bag-open" class="bag-btn">
+        bag (<span id="bag-count">0</span>)
+      </button>
+    </header>
+    <main class="bundle-layout">
+      <section class="bundle-picker">
+        <p class="hero-label">mix &amp; match · save up to 20%</p>
+        <h1>build your own mehfil bundle</h1>
+        <p>
+          Mix and match 4-packs of your favorite botanical pours — choose 250ml
+          glass bottles or 330ml chilled cans, then set a delivery cadence.
+        </p>
+        <div class="size-toggle">
+          <button class="size-btn active" data-type="bottle">
+            250ml glass bottles</button
+          ><button class="size-btn" data-type="can">330ml chilled cans</button>
+        </div>
+        <div id="bundle-sizes" class="size-toggle"></div>
+        <div id="bundle-list"></div>
+      </section>
+      <aside class="bundle-panel">
+        <h2 id="bundle-title"></h2>
+        <p id="bundle-progress"></p>
+        <p><b id="bundle-count"></b> 4-packs</p>
+        <label class="bundle-option"
+          ><span
+            ><input type="radio" name="buy" value="once" checked /> one-time
+            purchase</span
+          ><b id="price-once"></b
+        ></label>
+        <label class="bundle-option"
+          ><span
+            ><input type="radio" name="buy" value="sub" /> subscribe &amp; save
+            15%</span
+          ><b id="price-sub"></b
+        ></label>
+        <label for="bundle-cadence">delivery cadence</label>
+        <select id="bundle-cadence" disabled>
+          <option>4 weeks</option>
+          <option>2 weeks</option>
+          <option>6 weeks</option>
+        </select>
+        <div class="bundle-totals">
+          <p>bundle &amp; subscription savings <b id="bundle-savings"></b></p>
+          <p>bundle total <b id="bundle-total"></b></p>
+        </div>
+        <button id="bundle-add" class="hero-btn" disabled>
+          add bundle to bag
+        </button>
+      </aside>
+    </main>
+    <footer>
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo">mehfil</span>
+          <p>
+            brewed in gulberg, lahore. Zero-proof botanical spritzes crafted
+            with whole Pakistani orchard fruit, mountain spring water and zero
+            refined sugar.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>explore</h3>
+          <a href="index.html#flavors">flavors</a
+          ><a href="bundles.html">bundles</a><a href="about.html">about us</a
+          ><a href="contact.html">contact</a>
+        </div>
+      </div>
+    </footer>
+    <aside id="bag-drawer" class="bag-drawer" aria-label="Your bag">
+      <div class="bag-head">
+        <h2>your bag</h2>
+        <button id="bag-close">close</button>
+      </div>
+      <div id="bag-items"></div>
+      <div class="bag-foot">
+        <p>subtotal <b id="bag-subtotal"></b></p>
+        <p>chilled shipping <b id="bag-shipping"></b></p>
+        <p>total <b id="bag-total"></b></p>
+        <button id="bag-order" class="hero-btn">place chilled order</button>
+        <p id="bag-msg"></p>
+      </div>
+    </aside>
+    <div id="bag-overlay" class="bag-overlay"></div>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/bundles.js"></script>
+  </body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.ico" sizes="48x48" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <title>about us — mehfil</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="promo-bar">
+      karachi &amp; lahore next-day chilled delivery Rs. 250 · free shipping
+      over Rs. 3,000 · islamabad 48h
+    </div>
+    <header id="navbar">
+      <a class="logo" href="index.html">mehfil</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="index.html#flavors">flavors</a
+        ><a href="bundles.html">bundles</a
+        ><a class="active" href="about.html">about us</a
+        ><a href="contact.html">contact</a>
+      </nav>
+      <button id="bag-open" class="bag-btn">
+        bag (<span id="bag-count">0</span>)
+      </button>
+    </header>
+    <main>
+      <section class="about-hero">
+        <div>
+          <p class="hero-label">our story · gulberg iii, lahore</p>
+          <h1>born for long dastarkhwan nights.</h1>
+          <p>
+            We started mehfil in a small kitchen in Lahore because Pakistani
+            evenings deserved a grown-up pour without alcohol, artificial
+            syrups, or cloying sugar. Every bottle and chilled can begins with
+            real orchard harvests — pressed, steeped with whole spices, and
+            carbonated to a crisp finish.
+          </p>
+          <a class="hero-btn" href="bundles.html">build a custom bundle</a>
+          <a class="hero-btn light" href="index.html#flavors"
+            >see the flavors</a
+          >
+        </div>
+        <img
+          class="hero-art"
+          src="images/hero.jpg"
+          alt="Seven mehfil botanical aperitif bottles arranged with fresh Pakistani citrus, falsa berries, ginger and rose petals"
+        />
+      </section>
+      <section class="about-cards">
+        <article class="about-card">
+          <h3>whole orchard harvests</h3>
+          <p>
+            We source sun-ripened falsa from Multan, kagzi lime and kinnow from
+            Sargodha, Sindhri mango from Mirpurkhas, and green cardamom pods
+            from Swat — never extracts or flavor concentrates.
+          </p>
+        </article>
+        <article class="about-card">
+          <h3>zero refined sugar</h3>
+          <p>
+            Bright acidity, bitter quinine bark, roasted tamarind, and warming
+            chili do the heavy lifting — giving every sip complexity and dry
+            balance instead of a syrupy crash.
+          </p>
+        </article>
+        <article class="about-card">
+          <h3>250ml glass &amp; 330ml cans</h3>
+          <p>
+            Pour 250ml crown-cap glass bottles at the dinner table or pack
+            lightweight 330ml chilled cans for rooftop evenings, picnics, and
+            weekend drives.
+          </p>
+        </article>
+      </section>
+      <section class="about-farm">
+        <img
+          src="images/farm.jpg"
+          alt="A Punjabi citrus and lime farm at golden morning light with harvest baskets"
+        />
+        <div>
+          <p class="hero-label">sargodha &amp; multan farms</p>
+          <h2>picked at dawn, pressed by noon.</h2>
+          <p>
+            Our partner growers harvest fruit at peak ripeness and send crates
+            straight to our Gulberg kitchen. Within hours, botanicals are
+            cold-steeped, lightly carbonated with mountain spring water, and
+            dispatched chilled across Lahore, Karachi, and Islamabad.
+          </p>
+          <a href="contact.html">visit our gulberg tasting room →</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo">mehfil</span>
+          <p>
+            brewed in gulberg, lahore. Zero-proof botanical spritzes crafted
+            with whole Pakistani orchard fruit, mountain spring water and zero
+            refined sugar.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>explore</h3>
+          <a href="index.html#flavors">flavors</a
+          ><a href="bundles.html">bundles</a><a href="about.html">about us</a
+          ><a href="contact.html">contact</a>
+        </div>
+      </div>
+    </footer>
+    <aside id="bag-drawer" class="bag-drawer" aria-label="Your bag">
+      <div class="bag-head">
+        <h2>your bag</h2>
+        <button id="bag-close">close</button>
+      </div>
+      <div id="bag-items"></div>
+      <div class="bag-foot">
+        <p>subtotal <b id="bag-subtotal"></b></p>
+        <p>chilled shipping <b id="bag-shipping"></b></p>
+        <p>total <b id="bag-total"></b></p>
+        <button id="bag-order" class="hero-btn">place chilled order</button>
+        <p id="bag-msg"></p>
+      </div>
+    </aside>
+    <div id="bag-overlay" class="bag-overlay"></div>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

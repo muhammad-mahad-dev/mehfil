@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.ico" sizes="48x48" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <title>contact — mehfil</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="promo-bar">
+      karachi &amp; lahore next-day chilled delivery Rs. 250 · free shipping
+      over Rs. 3,000 · islamabad 48h
+    </div>
+    <header id="navbar">
+      <a class="logo" href="index.html">mehfil</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="index.html#flavors">flavors</a
+        ><a href="bundles.html">bundles</a><a href="about.html">about us</a
+        ><a class="active" href="contact.html">contact</a>
+      </nav>
+      <button id="bag-open" class="bag-btn">
+        bag (<span id="bag-count">0</span>)
+      </button>
+    </header>
+    <main class="contact-layout">
+      <section class="contact-info">
+        <p class="hero-label">gulberg iii · lahore</p>
+        <h1>say salam.</h1>
+        <p>
+          questions about chilled delivery, wedding dastarkhwan crates, or
+          stocking 250ml bottles and 330ml cans at your cafe? write to us below.
+        </p>
+        <h3>email</h3>
+        <p>hello@mehfil.pk</p>
+        <h3>tasting room &amp; kitchen</h3>
+        <p>
+          42-B, Main Boulevard, Gulberg III, Lahore<br />Tue–Sun · 12:00 pm –
+          9:00 pm
+        </p>
+        <h3>events &amp; stockists</h3>
+        <p>
+          Custom event packs available across Lahore, Karachi &amp; Islamabad.
+        </p>
+      </section>
+      <form id="contact-form" class="contact-form">
+        <h2>send us a note</h2>
+        <p>we reply within one business day.</p>
+        <label for="c-name">your name</label
+        ><input id="c-name" required placeholder="Zara Tariq" />
+        <label for="c-email">email</label
+        ><input
+          id="c-email"
+          type="email"
+          required
+          placeholder="zara@example.com"
+        />
+        <label for="c-topic">what is this about?</label>
+        <select id="c-topic">
+          <option>order &amp; chilled delivery</option>
+          <option>events, weddings &amp; gifting</option>
+          <option>stockists &amp; cafe wholesale</option>
+          <option>something else</option>
+        </select>
+        <label for="c-text">message</label
+        ><textarea id="c-text" rows="4" required></textarea>
+        <button class="hero-btn">send message</button>
+        <p id="contact-msg"></p>
+      </form>
+    </main>
+    <footer>
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo">mehfil</span>
+          <p>
+            brewed in gulberg, lahore. Zero-proof botanical spritzes crafted
+            with whole Pakistani orchard fruit, mountain spring water and zero
+            refined sugar.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>explore</h3>
+          <a href="index.html#flavors">flavors</a
+          ><a href="bundles.html">bundles</a><a href="about.html">about us</a
+          ><a href="contact.html">contact</a>
+        </div>
+      </div>
+    </footer>
+    <aside id="bag-drawer" class="bag-drawer" aria-label="Your bag">
+      <div class="bag-head">
+        <h2>your bag</h2>
+        <button id="bag-close">close</button>
+      </div>
+      <div id="bag-items"></div>
+      <div class="bag-foot">
+        <p>subtotal <b id="bag-subtotal"></b></p>
+        <p>chilled shipping <b id="bag-shipping"></b></p>
+        <p>total <b id="bag-total"></b></p>
+        <button id="bag-order" class="hero-btn">place chilled order</button>
+        <p id="bag-msg"></p>
+      </div>
+    </aside>
+    <div id="bag-overlay" class="bag-overlay"></div>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
